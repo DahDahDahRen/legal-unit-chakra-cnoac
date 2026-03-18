@@ -10,6 +10,7 @@ import { NavLink } from "react-router";
 export default function Home() {
   return (
     <>
+      {/* Main Page */}
       <Container backgroundColor="gray.800" py="4">
         <nav>
           <Flex justify="space-between" gap="4">
